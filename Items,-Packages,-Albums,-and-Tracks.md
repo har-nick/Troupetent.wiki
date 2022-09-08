@@ -18,4 +18,4 @@ In JSON data, the item type can be represented in one of two String formats, an 
 | Track   | Similar formatting to an album, with most data nullified.                                                                                 | "t"<br>"track"      |
 | Package | To simplify it, this is a Track or Album with merchandise.<br>An example of this would be a vinyl purchase which includes online album access. | "p"<br>"package"    |
 
-For a comprehensive breakdown of the data contained in each item type, head to Output Data.
+For an exhaustive breakdown of the data contained in each item type, head to Output Data.
