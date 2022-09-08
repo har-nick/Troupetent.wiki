@@ -1,6 +1,6 @@
 ## A Preface
 
-Whoever worked on this was a monster. Who hurt you, you poor soul?
+<sup>Whoever worked on this was a monster. Who hurt you, you poor soul?</sup>
 
 The best way to describe it is that every "album" or "track" you visibly see in your library isn't so. It's treated by the API as a record of your purchase with other details added in.
 
