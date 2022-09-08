@@ -9,7 +9,7 @@ Let's break that filename down:
 
 | Parameter  | Exaplanation   | Notes                                                     |
 |------------|----------------|-----------------------------------------------------------|
-| a          | The item type  | See Item Types for detailed explanation                   |
+| a          | The item type  | See [Item Types](https://github.com/har-nick/troupetent/wiki/Items,-Packages,-Albums,-and-Tracks#item-types) for detailed explanation                   |
 | 0006169183 | Item ID        |                                                           |
 | _16        | Size parameter | See size chart below for a hopefully exhaustive list      |
 | .jpg       | File extension | Tested with .png and .webp. Both redirect to a .jpeg file |
