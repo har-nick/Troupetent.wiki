@@ -1,6 +1,4 @@
-## Preface
-
-To get a proper grip of this guide you should probably read the other pages first. I'll be going all in on the terminology here.
+(To get a proper grip of this guide you should probably read the other pages first. I'll be going all in on the terminology here.)
 
 ## Introduction
 
