@@ -10,11 +10,13 @@ To use the underlying terminology, EVERYTHING you see is classed as an "Item", h
 
 Here's a graph of item types with details added in where appropriate.
 
-| Type    | Details                                                                                                                                        |
-|---------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| Album   | What you'd expect. A standard album.                                                                                                           |
-| Track   | Similar formatting to an album, with most information removed.                                                                                 |
-| Package | To simplify it, this is a Track or Album with merchandise.<br>An example of this would be a vinyl purchase which includes online album access. |
+In JSON data, the item type can be represented in one of two String formats, an initial or a full word. These have also been included.
+
+| Type    | Details                                                                                                                                        | Data Representation |
+|---------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
+| Album   | What you'd expect. A standard album.                                                                                                           | "a"<br>"album"      |
+| Track   | Similar formatting to an album, with most information removed.                                                                                 | "t"<br>"track"      |
+| Package | To simplify it, this is a Track or Album with merchandise.<br>An example of this would be a vinyl purchase which includes online album access. | "p"<br>"package"    |
 
 ## Contained Information
 
