@@ -1,4 +1,4 @@
-## A Preface
+## Preface
 
 <sup>Whoever worked on this was a monster. Who hurt you, you poor soul?</sup>
 
