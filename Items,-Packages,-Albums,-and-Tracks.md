@@ -15,11 +15,7 @@ In JSON data, the item type can be represented in one of two String formats, an 
 | Type    | Details                                                                                                                                        | Data Representation |
 |---------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|
 | Album   | What you'd expect. A standard album.                                                                                                           | "a"<br>"album"      |
-| Track   | Similar formatting to an album, with most information removed.                                                                                 | "t"<br>"track"      |
+| Track   | Similar formatting to an album, with most data nullified.                                                                                 | "t"<br>"track"      |
 | Package | To simplify it, this is a Track or Album with merchandise.<br>An example of this would be a vinyl purchase which includes online album access. | "p"<br>"package"    |
 
-## Contained Information
-
-Each item contains varying levels of "information". This includes purchase dates, whether it was a gift to you, and if so, the sender and the message of it.
-
-There isn't enough to where it's difficult to understand, most of it is self explanatory by its name and corresponding value. For posterity's sake, I'll explain some of the data I found confusing when parsing.
+For a comprehensive breakdown of the data contained in each item type, head to Output Data.
