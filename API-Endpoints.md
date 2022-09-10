@@ -6,7 +6,7 @@
 
 There are two main endpoints to Bandcamp's API. For the sake of my sanity and yours, I'll refer to them as the "Summary" and "Item" endpoints.
 
-The Summary endpoint is your first port of call. As you'd expect, it contains a summary of all items in your library. Do not trust this endpoint. It is a liar and a trickster.
+The Summary endpoint is your first port of call. As you'd expect, it contains a summary of all items in your library.
 
 The Item endpoint contains ALL of the data you need when referencing items and their relative information. It also includes streaming and download URLs, cover art URLs, and tracklists for each item.
 
