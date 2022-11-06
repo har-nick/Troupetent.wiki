@@ -1,6 +1,6 @@
 ## Table of Contents
 * [General](https://github.com/har-nick/troupetent/wiki/FAQ#General)  
-  * [What's all this "verification links" stuff?](https://github.com/har-nick/troupetent/wiki/FAQ#Whats_all_this_verification_links_stuff)
+  * [What's all this "verification links" stuff?](https://github.com/har-nick/troupetent/wiki/FAQ#whats-all-this-verification-links-stuff)
 
 # General
 ## What's all this "verification links" stuff?
