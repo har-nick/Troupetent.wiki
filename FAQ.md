@@ -1,4 +1,18 @@
 # General
+## What platforms does Troupetent support?
+Troupetent is being developed with broad platform support in mind. In descending order of importance:
+1. Android
+2. Linux
+3. Windows
+4. MacOS / iPhone
+
+Linux support will likely be offered in the form of a [Flatpak](https://docs.flatpak.org/en/latest/introduction.html).
+
+Windows support is possible, however there are [issues](https://youtrack.jetbrains.com/issue/KT-43024/Kotlin-Native-Windows-as-cross-compilation-target) that could affect its stability that I'm not comfortable with.
+
+Support for Apple platforms won't happen until I own a Mac. I'm _far_ too poor for that.
+
+# Android
 ## What's all this "verification links" stuff?
 If Bandcamp detects your login to be suspicious, it will send you an email with a verification link. In Android 11 and below, Troupetent will open that link for you and log you in. In Android 12, Troupetent can't by default without some work on the user's end.
 
