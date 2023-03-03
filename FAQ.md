@@ -1,4 +1,9 @@
 # General
+## What does "Troupetent" mean?
+I'm bad at naming projects, so I took synonyms from the Bandcamp brand.
+
+"Band" becomes "Troupe", and "camp" becomes "tent(s)". Troupetent. Figured it rolled off the tongue well enough.
+
 ## What platforms does Troupetent support?
 Troupetent is being developed with broad platform support in mind. In descending order of importance:
 1. Android
