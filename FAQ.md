@@ -1,7 +1,3 @@
-## Table of Contents
-* [General](https://github.com/har-nick/troupetent/wiki/FAQ#General)  
-  * [What's all this "verification links" stuff?](https://github.com/har-nick/troupetent/wiki/FAQ#whats-all-this-verification-links-stuff)
-
 # General
 ## What's all this "verification links" stuff?
 If Bandcamp detects your login to be suspicious, it will send you an email with a verification link. In Android 11 and below, Troupetent will open that link for you and log you in. In Android 12, Troupetent can't by default without some work on the user's end.
